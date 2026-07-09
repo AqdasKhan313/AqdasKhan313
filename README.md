@@ -79,6 +79,7 @@
   <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer">
   <img src="https://skillicons.dev/icons?i=vscode" alt="Visual Studio Code" width="40" height="40"/>
 </a>
+
   <a href="https://www.jetbrains.com/pycharm/" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=pycharm" alt="PyCharm" width="40" height="40"/>
   </a>
