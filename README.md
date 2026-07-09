@@ -6,7 +6,7 @@
 
 ## 👨‍💻 About Me
 
-# Hi, I'm **Aqdas Khan** 👋 
+Hi, I'm **Aqdas Khan** 👋 
 
 - 🚀 Computer Engineering Student | Web Developer | Aspiring AI/ML Engineer 🤖, passionate about building real-world tech solutions and solving complex problems 🧩  
 - I work across Python, C/C++, Libraries (Numpy,Pandas), Frameworks, Web designing & developing, AI/ML parts and love turning ideas into practical products 🚀 
@@ -41,7 +41,7 @@
   <img align="right" height="270" width="400" alt="GIF" src="https://user-images.githubusercontent.com/74038190/212749168-86d6c7ab-98da-409b-998f-c5b74721badd.gif">
 </a>
 <br>
-<h2 align="left">🌐 Connect with Me:</h2>
+<h3 align="left">🌐 Connect with Me:</h3>
 <p align="left">
 <a href="https://github.com/aqdaskhan313" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="aqdaskhan313" height="30" width="40" /></a>
 <a href="https://linkedin.com/in/aqdaskhan313" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="aqdaskhan313" height="30" width="40" /></a>
@@ -49,7 +49,7 @@
 <a href="https://www.instagram.com/aqdas_khan_98.98" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="aqdaskhan313" height="30" width="40" /></a>
 <a href="https://leetcode.com/u/AqdasKhan313" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="aqdaskhan313" height="30" width="40" /></a>
 <br>
-<h2 align="left">🛠️ Tech Stack:</h2>
+<h3 align="left">🛠️ Tech Stack:</h3>
 
 <p align="left">
   <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
@@ -110,7 +110,7 @@
   </a>
 
 </p>
-<br>
+
 
 ## ⚡ GitHub Analytics
 <p align="center">
@@ -119,7 +119,7 @@
      src="https://github-streak-stats-ruby.vercel.app/?user=aqdaskhan313&theme=radical"/>
   <img height="130" src="imgs/right.png"/>
 </p>
-<br>
+
 
 ## 📈 Contribution Activity
 <div align="center">
