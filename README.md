@@ -6,7 +6,7 @@
 
 ## 👨‍💻 About Me
 
-## Hi, I'm **Aqdas Khan** 👋 
+# Hi, I'm **Aqdas Khan** 👋 
 
 - 🚀 Computer Engineering Student | Web Developer | Aspiring AI/ML Engineer 🤖, passionate about building real-world tech solutions and solving complex problems 🧩  
 - I work across Python, C/C++, Libraries (Numpy,Pandas), Frameworks, Web designing & developing, AI/ML parts and love turning ideas into practical products 🚀 
@@ -110,22 +110,27 @@
   </a>
 
 </p>
+<br>
 
-<br><br>
+### ⚡ GitHub Analytics
 <p align="center">
   <img height="130" src="imgs/left.png"/>
   <img height="180" width="400"
      src="https://github-streak-stats-ruby.vercel.app/?user=aqdaskhan313&theme=radical"/>
   <img height="130" src="imgs/right.png"/>
 </p>
+<br>
 
+### 📈 Contribution Activity
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="Snake animation" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=aqdaskhan313&theme=tokyo-night&hide_border=true&area=true" />
+
 </div>
 <br>
 <div align="center">
   
-### 🌟 Thanks for visiting! Don't forget to star the repositories you like.
+## 🌟 Thanks for visiting! Don't forget to star the repositories you like.
 <div align="center">
 
 ### • Build  • Learn  • Ship  • Repeat
