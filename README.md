@@ -6,7 +6,7 @@
 
 ## 👨‍💻 About Me
 
-Hi, I'm **Aqdas Khan** 👋 
+# Hi, I'm **Aqdas Khan** 👋 
 
 - 🚀 Computer Engineering Student | Web Developer | Aspiring AI/ML Engineer 🤖, passionate about building real-world tech solutions and solving complex problems 🧩  
 - I work across Python, C/C++, Libraries (Numpy,Pandas), Frameworks, Web designing & developing, AI/ML parts and love turning ideas into practical products 🚀 
@@ -72,7 +72,7 @@ Hi, I'm **Aqdas Khan** 👋
   </a>
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=git" alt="Git" width="40" height="40"/>
-  </a>
+  </a
   <a href="https://github.com/" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="40" height="40"/>
   </a>
@@ -110,18 +110,18 @@ Hi, I'm **Aqdas Khan** 👋
   </a>
 
 </p>
+<br>
 
-
-## ⚡ GitHub Analytics
+### ⚡ GitHub Analytics
 <p align="center">
   <img height="130" src="imgs/left.png"/>
   <img height="180" width="400"
      src="https://github-streak-stats-ruby.vercel.app/?user=aqdaskhan313&theme=radical"/>
   <img height="130" src="imgs/right.png"/>
 </p>
+<br>
 
-
-## 📈 Contribution Activity
+### 📈 Contribution Activity
 <div align="center">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=aqdaskhan313&theme=tokyo-night&hide_border=true&area=true" />
@@ -133,7 +133,7 @@ Hi, I'm **Aqdas Khan** 👋
 ## 🌟 Thanks for visiting! Don't forget to star the repositories you like.
 <div align="center">
 
-## • Build  • Learn  • Ship  • Repeat
+### • Build  • Learn  • Ship  • Repeat
 
 </div>
 
