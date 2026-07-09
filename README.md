@@ -41,7 +41,7 @@
   <img align="right" height="270" width="400" alt="GIF" src="https://user-images.githubusercontent.com/74038190/212749168-86d6c7ab-98da-409b-998f-c5b74721badd.gif">
 </a>
 <br>
-<h3 align="left">🌐 Connect with Me:</h3>
+<h2 align="left">🌐 Connect with Me:</h2>
 <p align="left">
 <a href="https://github.com/aqdaskhan313" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="aqdaskhan313" height="30" width="40" /></a>
 <a href="https://linkedin.com/in/aqdaskhan313" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="aqdaskhan313" height="30" width="40" /></a>
@@ -49,7 +49,7 @@
 <a href="https://www.instagram.com/aqdas_khan_98.98" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="aqdaskhan313" height="30" width="40" /></a>
 <a href="https://leetcode.com/u/AqdasKhan313" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="aqdaskhan313" height="30" width="40" /></a>
 <br>
-<h3 align="left">🛠️ Tech Stack:</h3>
+<h2 align="left">🛠️ Tech Stack:</h2>
 
 <p align="left">
   <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
@@ -72,7 +72,7 @@
   </a>
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=git" alt="Git" width="40" height="40"/>
-  </a
+  </a>
   <a href="https://github.com/" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="40" height="40"/>
   </a>
@@ -112,7 +112,7 @@
 </p>
 <br>
 
-### ⚡ GitHub Analytics
+## ⚡ GitHub Analytics
 <p align="center">
   <img height="130" src="imgs/left.png"/>
   <img height="180" width="400"
@@ -121,7 +121,7 @@
 </p>
 <br>
 
-### 📈 Contribution Activity
+## 📈 Contribution Activity
 <div align="center">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=aqdaskhan313&theme=tokyo-night&hide_border=true&area=true" />
@@ -133,7 +133,7 @@
 ## 🌟 Thanks for visiting! Don't forget to star the repositories you like.
 <div align="center">
 
-### • Build  • Learn  • Ship  • Repeat
+## • Build  • Learn  • Ship  • Repeat
 
 </div>
 
