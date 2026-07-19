@@ -13,9 +13,12 @@
 - Beyond coding, I enjoy sharing knowledge 🎙️, Playing 🏏, Travelling ✈️, Exploring 🔍 and collaborating with fellow developers 🤝 Always open to meaningful conversations around tech, learning, and innovation ✨
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=aqdaskhan313&label=Profile%20views&color=0e75b6&style=flat" alt="aqdaskhan313" /> •
-  <img alt="GitHub Followers" src="https://img.shields.io/github/followers/aqdaskhan313?label=Followers&style=social"> •
-  <img src="https://img.shields.io/github/stars/aqdaskhan313?label=Stars" alt="Total GitHub Stars">
+  <a href="https://github.com/AqdasKhan313">
+    <img src="https://komarev.com/ghpvc/?username=AqdasKhan313&label=Profile%20Views&color=blue&style=for-the-badge" />
+  </a>
+  <a href="https://github.com/AqdasKhan313?tab=followers">
+    <img src="https://img.shields.io/github/followers/AqdasKhan313?style=for-the-badge" />
+  </a>
 </p>
 
 <br>
