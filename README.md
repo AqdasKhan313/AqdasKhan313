@@ -16,9 +16,6 @@
   <a href="https://github.com/AqdasKhan313">
     <img src="https://komarev.com/ghpvc/?username=AqdasKhan313&label=Profile%20Views&color=blue&style=for-the-badge" />
   </a>
-  <a href="https://github.com/AqdasKhan313?tab=followers">
-    <img src="https://img.shields.io/github/followers/AqdasKhan313?style=for-the-badge" />
-  </a>
 </p>
 
 <br>
