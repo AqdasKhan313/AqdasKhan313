@@ -48,6 +48,7 @@
 <a href="https://kaggle.com/aqdaskhan313" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="aqdaskhan313" height="30" width="40" /></a>
 <a href="https://www.instagram.com/aqdas_khan_98.98" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="aqdaskhan313" height="30" width="40" /></a>
 <a href="https://leetcode.com/u/AqdasKhan313" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="aqdaskhan313" height="30" width="40" /></a>
+<a href="https://vercel.com/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vercel/vercel-original.svg" alt="Vercel" height="30" width="40" /></a>
 <br>
 <h3 align="left">🛠️ Tech Stack:</h3>
 
