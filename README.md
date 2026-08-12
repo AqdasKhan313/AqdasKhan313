@@ -117,7 +117,7 @@
 <p align="center">
   <img height="130" src="imgs/left.png"/>
   <img height="180" width="400"
-     src="https://github-streak-stats-ruby.vercel.app/?user=aqdaskhan313&theme=radical"/>
+     src="https://streak-stats.vercel.app/?user=aqdaskhan313&theme=radical"/>
   <img height="130" src="imgs/right.png"/>
 </p>
 <br>
